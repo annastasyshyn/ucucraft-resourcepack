@@ -1,0 +1,14 @@
+{
+  "namespace": "ucucraft",
+  "pack_dir": "pack",
+  "zip": "ucucraft-sounds.zip",
+  "pack_format": 88,
+  "sound_category": "ambient",
+  "sound_folder": "area",
+  "quality": 5,
+  "server_jar": "../ucucraft-countries/run/cache/mojang_26.2.jar",
+  "server_properties": "../ucucraft-countries/run/server.properties",
+  "countries_config": "../ucucraft-countries/run/plugins/Countries/config.yml",
+  "base_url": "http://127.0.0.1:8124",
+  "serve_port": 8124
+}
